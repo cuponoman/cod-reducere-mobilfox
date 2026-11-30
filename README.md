@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Cuvinte cheie: [cod reducere Mobilfox](https://cuponoman.ro/magazin/mobilfox), [voucher Mobilfox](https://cuponoman.ro/magazin/mobilfox), [cupon Mobilfox](https://cuponoman.ro/magazin/mobilfox), [cod promotional Mobilfox](https://cuponoman.ro/magazin/mobilfox) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cupon, cod promotional, cod reducere, [voucher Mobilfox](https://cuponoman.ro/magazin/mobilfox) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
